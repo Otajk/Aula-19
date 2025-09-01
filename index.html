@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 19</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Criar elementos do DOM</h1>
+    <form action="">
+    <h2>Produto</h2>
+    <div id="info">
+    <div>
+    <label for="produto">Nome</label>
+    <input type="text" id="produto" name="produto" placeholder="Digite aqui">
+    <p id="error1" style="color: red; display: none; font-size: 0.8rem;">Digite o nome do produto</p>
+    </div>
+    <div>
+    <label for="preco">Preço</label>
+    <input type="text" id="preco" name="preco" placeholder="R$ 00,00">
+    <p id="error2" style="color: red; display: none; font-size: 0.8rem;" >Digite o preço do produto</p>
+    </div>
+    </div>
+    <div id="botoes">
+    <button id="btn-adicionar" type="button">Adicionar</button>
+    <button id="btn-remover" type="button">Remover</button>
+
+    </div>
+    <ul id="container">
+        
+    </ul>
+    
+    </form>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
